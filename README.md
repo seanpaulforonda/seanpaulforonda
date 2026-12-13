@@ -8,75 +8,45 @@
 
 <h2 align="center">My Tech Stack</h2>
 
-<table align="center">
-<tr>
-<td width="440" valign="top" align="center">
-
-<h3 align="center">AI</h3>
 <p align="center">
-  <img src="icons/gemini.svg" alt="Gemini" width="44" height="44" />&nbsp;
-  <img src="icons/claude.svg" alt="Claude" width="44" height="44" />&nbsp;
-  <img src="icons/openai.svg" alt="OpenAI" width="44" height="44" />&nbsp;
-  <img src="icons/antigravity.svg" alt="Antigravity" width="44" height="44" />
-</p>
-
-<h3 align="center">Videos</h3>
-<p align="center">
-  <img src="icons/capcut.svg" alt="CapCut" width="44" height="44" />&nbsp;
-  <img src="icons/alight_motion.svg" alt="Alight Motion" width="44" height="44" />
-</p>
-
-<h3 align="center">Graphics</h3>
-<p align="center">
-  <img src="icons/canva.svg" alt="Canva" width="44" height="44" />&nbsp;
-  <img src="icons/picsart.svg" alt="Picsart" width="44" height="44" />&nbsp;
+  <img src="icons/gemini.svg" alt="Gemini" width="44" height="44" />&nbsp;&nbsp;
+  <img src="icons/claude.svg" alt="Claude" width="44" height="44" />&nbsp;&nbsp;
+  <img src="icons/openai.svg" alt="OpenAI" width="44" height="44" />&nbsp;&nbsp;
+  <img src="icons/antigravity.svg" alt="Antigravity" width="44" height="44" />&nbsp;&nbsp;
+  <img src="icons/capcut.svg" alt="CapCut" width="44" height="44" />&nbsp;&nbsp;
+  <img src="icons/alight_motion.svg" alt="Alight Motion" width="44" height="44" />&nbsp;&nbsp;
+  <img src="icons/canva.svg" alt="Canva" width="44" height="44" />&nbsp;&nbsp;
+  <img src="icons/picsart.svg" alt="Picsart" width="44" height="44" />&nbsp;&nbsp;
   <img src="icons/photoshop.svg" alt="Photoshop" width="44" height="44" />
 </p>
 
-<br />
-
-</td>
-<td width="440" valign="top" align="center">
-
-<h3 align="center">Workflow</h3>
 <p align="center">
-  <img src="icons/git.svg" alt="Git" width="44" height="44" />&nbsp;
-  <img src="icons/github.svg" alt="GitHub" width="44" height="44" />&nbsp;
-  <img src="icons/vscode.svg" alt="VSCode" width="44" height="44" />&nbsp;
-  <img src="icons/clickup.svg" alt="ClickUp" width="44" height="44" />&nbsp;
-  <img src="icons/notion.svg" alt="Notion" width="44" height="44" />&nbsp;
-  <img src="icons/gmail.svg" alt="Gmail" width="44" height="44" />
-</p>
-
-<h3 align="center">Frontend</h3>
-<p align="center">
-  <img src="icons/html.svg" alt="HTML5" width="44" height="44" />&nbsp;
-  <img src="icons/css.svg" alt="CSS3" width="44" height="44" />&nbsp;
+  <img src="icons/git.svg" alt="Git" width="44" height="44" />&nbsp;&nbsp;
+  <img src="icons/github.svg" alt="GitHub" width="44" height="44" />&nbsp;&nbsp;
+  <img src="icons/vscode.svg" alt="VSCode" width="44" height="44" />&nbsp;&nbsp;
+  <img src="icons/clickup.svg" alt="ClickUp" width="44" height="44" />&nbsp;&nbsp;
+  <img src="icons/notion.svg" alt="Notion" width="44" height="44" />&nbsp;&nbsp;
+  <img src="icons/gmail.svg" alt="Gmail" width="44" height="44" />&nbsp;&nbsp;
+  <img src="icons/html.svg" alt="HTML5" width="44" height="44" />&nbsp;&nbsp;
+  <img src="icons/css.svg" alt="CSS3" width="44" height="44" />&nbsp;&nbsp;
   <img src="icons/js.svg" alt="JavaScript" width="44" height="44" />
 </p>
 
-<h3 align="center">Backend</h3>
 <p align="center">
-  <img src="icons/php.svg" alt="PHP" width="44" height="44" />&nbsp;
-  <img src="icons/mysql.svg" alt="MySQL" width="44" height="44" />&nbsp;
-  <img src="icons/java.svg" alt="Java" width="44" height="44" />&nbsp;
-  <img src="icons/python.svg" alt="Python" width="44" height="44" />&nbsp;
-  <img src="icons/cpp.svg" alt="C++" width="44" height="44" />&nbsp;
+  <img src="icons/php.svg" alt="PHP" width="44" height="44" />&nbsp;&nbsp;
+  <img src="icons/mysql.svg" alt="MySQL" width="44" height="44" />&nbsp;&nbsp;
+  <img src="icons/java.svg" alt="Java" width="44" height="44" />&nbsp;&nbsp;
+  <img src="icons/python.svg" alt="Python" width="44" height="44" />&nbsp;&nbsp;
+  <img src="icons/cpp.svg" alt="C++" width="44" height="44" />&nbsp;&nbsp;
   <img src="icons/vercel.svg" alt="Vercel" width="44" height="44" />
 </p>
-
-<br />
-
-</td>
-</tr>
-</table>
 
 
 <h2 align="center">🤝 Let's Connect and Collaborate</h2>
 
 <p align="center">
   <a href="https://linkedin.com/in/seanpaulforonda" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBBNjZDMiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" alt="LinkedIn" />
   </a>&nbsp;&nbsp;
   <a href="mailto:seanpaulforonda@gmail.com">
     <img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />

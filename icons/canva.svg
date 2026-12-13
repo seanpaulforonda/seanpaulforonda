@@ -1,17 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44" fill="none">
-  <defs>
-    <filter id="mono" color-interpolation-filters="sRGB">
-      <feColorMatrix type="saturate" values="0"/>
-      <feComponentTransfer>
-        <feFuncR type="linear" slope="1.25" intercept="0.08"/>
-        <feFuncG type="linear" slope="1.25" intercept="0.08"/>
-        <feFuncB type="linear" slope="1.25" intercept="0.08"/>
-      </feComponentTransfer>
-    </filter>
-  </defs>
-  <rect x="0.5" y="0.5" width="43" height="43" rx="10" fill="#18181B" stroke="#27272A"/>
-  <svg x="10" y="10" width="24" height="24" viewBox="0 0 150 151" filter="url(#mono)">
-    <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="150px" height="151px" viewBox="0 0 150 151" enable-background="new 0 0 150 151" xml:space="preserve">  <image id="image0" width="150" height="151" x="0" y="0"
     xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJYAAACXCAMAAADAg1J1AAAAIGNIUk0AAHomAACAhAAA+gAAAIDo
 AAB1MAAA6mAAADqYAAAXcJy6UTwAAAF3UExURUdwTEJu4jh+3BKv0Qq30ADDzgK60Baj0gPBzge7
@@ -136,5 +124,4 @@ CDxbW7W1L1/dk0lpe1j36tXLfztevaqre1Ad6P8BSSKBkpm7u7cAAAAldEVYdGRhdGU6Y3JlYXRl
 ADIwMjYtMDgtMDZUMTU6MzM6MzkrMDA6MDDNv4VEAAAAJXRFWHRkYXRlOm1vZGlmeQAyMDI2LTA4
 LTA2VDE1OjMzOjM5KzAwOjAwvOI9+AAAACh0RVh0ZGF0ZTp0aW1lc3RhbXAAMjAyNi0wOC0wNlQx
 NTozMzozOSswMDowMOv3HCcAAAAASUVORK5CYII=" />
-  </svg>
 </svg>
