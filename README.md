@@ -47,6 +47,7 @@
   <img src="icons/vercel.svg" alt="Vercel" width="44" height="44" />
 </p>
 
+<br />
 
 <h2 align="center">🤝 Let's Connect and Collaborate</h2>
 
@@ -64,6 +65,8 @@
     <img src="https://img.shields.io/badge/Facebook-18181B?style=for-the-badge&logo=facebook&logoColor=1877F2" alt="Facebook" />
   </a>
 </p>
+
+<br />
 
 <h3 align="center">
   <em>"Design. Edit. Code. Repeat."</em>
