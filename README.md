@@ -11,11 +11,11 @@
 <p align="center">
   <img src="icons/gemini.svg" alt="Gemini" width="44" height="44" />&nbsp;&nbsp;
   <img src="icons/claude.svg" alt="Claude" width="44" height="44" />&nbsp;&nbsp;
-  <img src="icons/openai.svg?v=2" alt="OpenAI" width="44" height="44" />&nbsp;&nbsp;
+  <img src="icons/openai.svg" alt="OpenAI" width="44" height="44" />&nbsp;&nbsp;
   <img src="icons/antigravity.svg" alt="Antigravity" width="44" height="44" />&nbsp;&nbsp;
-  <img src="icons/capcut.svg?v=2" alt="CapCut" width="44" height="44" />&nbsp;&nbsp;
-  <img src="icons/alight_motion.svg?v=2" alt="Alight Motion" width="44" height="44" />&nbsp;&nbsp;
-  <img src="icons/canva.svg?v=2" alt="Canva" width="44" height="44" />&nbsp;&nbsp;
+  <img src="icons/capcut.svg" alt="CapCut" width="44" height="44" />&nbsp;&nbsp;
+  <img src="icons/alight_motion.svg" alt="Alight Motion" width="44" height="44" />&nbsp;&nbsp;
+  <img src="icons/canva.svg" alt="Canva" width="44" height="44" />&nbsp;&nbsp;
   <img src="icons/picsart.svg" alt="Picsart" width="44" height="44" />&nbsp;&nbsp;
   <img src="icons/photoshop.svg" alt="Photoshop" width="44" height="44" />
 </p>
@@ -23,7 +23,7 @@
 <p align="center">
   <img src="icons/git.svg" alt="Git" width="44" height="44" />&nbsp;&nbsp;
   <img src="icons/github.svg" alt="GitHub" width="44" height="44" />&nbsp;&nbsp;
-  <img src="icons/vscode.svg?v=2" alt="VSCode" width="44" height="44" />&nbsp;&nbsp;
+  <img src="icons/vscode.svg" alt="VSCode" width="44" height="44" />&nbsp;&nbsp;
   <img src="icons/clickup.svg" alt="ClickUp" width="44" height="44" />&nbsp;&nbsp;
   <img src="icons/notion.svg" alt="Notion" width="44" height="44" />&nbsp;&nbsp;
   <img src="icons/gmail.svg" alt="Gmail" width="44" height="44" />&nbsp;&nbsp;
