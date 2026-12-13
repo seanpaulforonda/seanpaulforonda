@@ -65,8 +65,6 @@
   </a>
 </p>
 
-<br />
-
 <h3 align="center">
   <em>"Design. Edit. Code. Repeat."</em>
 </h3>
