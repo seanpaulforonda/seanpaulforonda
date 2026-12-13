@@ -58,9 +58,6 @@
   <a href="mailto:seanpaulforonda@gmail.com">
     <img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>&nbsp;&nbsp;
-  <a href="https://instagram.com/its_zshinnn" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-18181B?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
-  </a>&nbsp;&nbsp;
   <a href="https://www.facebook.com/seanpaul.foronda/" target="_blank">
     <img src="https://img.shields.io/badge/Facebook-18181B?style=for-the-badge&logo=facebook&logoColor=1877F2" alt="Facebook" />
   </a>
