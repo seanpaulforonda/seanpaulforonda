@@ -6,9 +6,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=30&duration=3500&pause=1000&color=FFFFFF&center=true&vCenter=true&width=880&lines=Full+Stack+Developer;AI+Enthusiast;Video+Editor;Graphics+Designer;Passionate+about+Code+and+Design" alt="Typing SVG" />
 </p>
 
-<p align="center">
+<h2 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=1&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=500&height=40&lines=My+Tech+Stack" alt="My Tech Stack" />
-</p>
+</h2>
 
 <p align="center">
   <img src="icons/gemini.svg" alt="Gemini" width="44" height="44" />&nbsp;&nbsp;
@@ -51,9 +51,9 @@
 
 <br />
 
-<p align="center">
+<h2 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=1&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=500&height=40&lines=Let's+Connect+and+Collaborate" alt="Let's Connect and Collaborate" />
-</p>
+</h2>
 
 <p align="center">
   <a href="https://linkedin.com/in/seanpaulforonda" target="_blank">
