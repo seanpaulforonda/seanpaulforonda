@@ -6,7 +6,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=30&duration=3500&pause=1000&color=FFFFFF&center=true&vCenter=true&width=880&lines=Full+Stack+Developer;AI+Enthusiast;Video+Editor;Graphics+Designer;Passionate+about+Code+and+Design" alt="Typing SVG" />
 </p>
 
-<h2 align="center">My Tech Stack</h2>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=1&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=500&height=40&lines=My+Tech+Stack" alt="My Tech Stack" />
+</p>
 
 <p align="center">
   <img src="icons/gemini.svg" alt="Gemini" width="44" height="44" />&nbsp;&nbsp;
@@ -49,12 +51,11 @@
 
 <br />
 
-<h2 align="center">Let's Connect and Collaborate</h2>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=1&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=500&height=40&lines=Let's+Connect+and+Collaborate" alt="Let's Connect and Collaborate" />
+</p>
 
 <p align="center">
-  <a href="https://seanpaul.is-a.dev/" target="_blank">
-    <img src="https://img.shields.io/badge/Website-18181B?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Website" />
-  </a>&nbsp;&nbsp;
   <a href="https://linkedin.com/in/seanpaulforonda" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBBNjZDMiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" alt="LinkedIn" />
   </a>&nbsp;&nbsp;
@@ -63,14 +64,17 @@
   </a>&nbsp;&nbsp;
   <a href="https://www.facebook.com/seanpaul.foronda/" target="_blank">
     <img src="https://img.shields.io/badge/Facebook-18181B?style=for-the-badge&logo=facebook&logoColor=1877F2" alt="Facebook" />
+  </a>&nbsp;&nbsp;
+  <a href="https://seanpaul.is-a.dev/" target="_blank">
+    <img src="https://img.shields.io/badge/Website-18181B?style=for-the-badge" alt="Website" />
   </a>
 </p>
 
 <br />
 
-<h3 align="center">
-  <em>"Design. Edit. Code. Repeat."</em>
-</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=1&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=500&height=35&lines=%22Design.+Edit.+Code.+Repeat.%22" alt="Design. Edit. Code. Repeat." />
+</p>
 
 <p align="center">
   <img width="100%" src="footer.png" alt="Footer" />
