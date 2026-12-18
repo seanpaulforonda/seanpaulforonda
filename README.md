@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="banner.webp" alt="Sean Paul Banner" />
+  <img width="100%" src="banner.jpg" alt="Sean Paul Banner" />
 </p>
 
 <p align="center">
@@ -77,5 +77,5 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="footer.png" alt="Footer" />
+  <img width="100%" src="footer.jpg" alt="Footer" />
 </p>
