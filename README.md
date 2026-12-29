@@ -20,10 +20,11 @@
   <img src="icons/canva.svg" alt="Canva" width="44" height="44" />&nbsp;&nbsp;
   <img src="icons/picsart.svg" alt="Picsart" width="44" height="44" />&nbsp;&nbsp;
   <img src="icons/photoshop.svg" alt="Photoshop" width="44" height="44" />&nbsp;&nbsp;
-  <img src="icons/git.svg" alt="Git" width="44" height="44" />
+  <img src="icons/google_flow.png" alt="Google Flow" width="44" height="44" />
 </p>
 
 <p align="center">
+  <img src="icons/git.svg" alt="Git" width="44" height="44" />&nbsp;&nbsp;
   <img src="icons/github.svg" alt="GitHub" width="44" height="44" />&nbsp;&nbsp;
   <img src="icons/vscode.svg" alt="VSCode" width="44" height="44" />&nbsp;&nbsp;
   <img src="icons/clickup.svg" alt="ClickUp" width="44" height="44" />&nbsp;&nbsp;
@@ -32,11 +33,11 @@
   <img src="icons/html.svg" alt="HTML5" width="44" height="44" />&nbsp;&nbsp;
   <img src="icons/css.svg" alt="CSS3" width="44" height="44" />&nbsp;&nbsp;
   <img src="icons/js.svg" alt="JavaScript" width="44" height="44" />&nbsp;&nbsp;
-  <img src="icons/react.svg" alt="React" width="44" height="44" />&nbsp;&nbsp;
-  <img src="icons/tailwind.svg" alt="Tailwind CSS" width="44" height="44" />
+  <img src="icons/react.svg" alt="React" width="44" height="44" />
 </p>
 
 <p align="center">
+  <img src="icons/tailwind.svg" alt="Tailwind CSS" width="44" height="44" />&nbsp;&nbsp;
   <img src="icons/vite.svg" alt="Vite" width="44" height="44" />&nbsp;&nbsp;
   <img src="icons/flutter.svg" alt="Flutter" width="44" height="44" />&nbsp;&nbsp;
   <img src="icons/expo.svg" alt="Expo" width="44" height="44" />&nbsp;&nbsp;
